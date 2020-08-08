@@ -1,0 +1,10 @@
+Welcome to the AWS_Notes wiki!
+
+* Course & Exam Introduction
+* * Overview of AWS Course
+* * Overview of AWS Exam
+* AWS Regions & Availability Zone
+* * Global footprint
+* * Regions & Availability Zones
+* * Edge locations
+* * Regional & local edge cache
